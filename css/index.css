@@ -1,0 +1,814 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+img {
+    width: 100%;
+}
+
+.clr {
+    clear: both;
+}
+
+.container {
+    width: 85%;
+    margin-inline: auto;
+    /* background-color: aqua; */
+}
+
+/* End of global settings */
+/* =================================== */
+
+.nav {
+    background-color: #020202;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999999999;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-logo {
+    /* background-color: aliceblue; */
+    width: 20%;
+    float: left;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    /* border: 5px white solid; */
+}
+
+.nav-logo a {
+    color: rgb(255, 48, 91);
+}
+
+.nav-links {
+    /* background-color: bisque; */
+    width: 60%;
+    float: right;
+    padding: 15px 15px;
+}
+
+.nav-links li {
+    /* background-color: aquamarine; */
+    width: 10%;
+    float: left;
+    font-size: 16px;
+    /* border: 5px white solid; */
+    text-align: center;
+    font-weight: lighter;
+    position: relative;
+    left: 20%;
+}
+
+.nav-links a {
+    color:
+        rgb(255, 233, 238);
+}
+
+/* End of nav section*/
+/* ====================================== */
+
+.home {
+    height: 100vh;
+    background-image: url(./../images/background.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+
+.backgroud-color {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #090909d2;
+}
+
+.home-content {
+    /* background-color: aqua; */
+    position: absolute;
+    top: 40%;
+    left: 35%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-content h3 {
+    color:
+        rgb(255, 255, 255);
+    font-size: 24px;
+    padding: 5px;
+}
+
+.home-content h1 {
+    color: rgb(255, 48, 91);
+    font-size: 70px;
+    padding: 5px;
+
+}
+
+.home-content h4 {
+    color:
+        rgb(255, 255, 255);
+    font-size: 26px;
+    padding: 5px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* End of home section */
+/* ============================================= */
+.about {
+    /* background-color: #2f701e; */
+    margin-top: 40px;
+    padding-bottom: 250;
+    position: relative;
+
+}
+
+.about .container {
+    position: relative;
+}
+
+.about-person {
+    /* background-color: #1e6a70; */
+    width: 50%;
+    float: left;
+    position: relative;
+
+}
+
+.about-person .border {
+    /* background-color: #712470; */
+    border: 7px solid #555555;
+    border-radius: 5px;
+    width: 315px;
+    height: 400px;
+    position: relative;
+    top: 70px;
+    left: 160px;
+    float: left;
+
+
+}
+
+.about-person .person-img {
+    width: 50%;
+    position: relative;
+    right: 135px;
+    top: 90px;
+    bottom: 50px;
+    float: left;
+}
+
+.about-person .person-img img {
+    border-radius: 5px;
+}
+
+.about-content {
+    width: 50%;
+    float: right;
+    position: relative;
+    top: 70px;
+    right: 100px;
+}
+
+.about-content h2::before {
+    content: "I";
+    font-size: 34px;
+    color: #FF305B;
+}
+
+.about-content h2 {
+    margin: 3px;
+    padding: 5px;
+    font-size: 34px;
+    color: rgb(51, 51, 51);
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.about-content p {
+    margin: 5px;
+    padding: 10px;
+    color:
+        rgb(85, 85, 85);
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.about-content hr {
+    border: 1px #999999 dashed;
+    margin: 20px;
+
+}
+
+.about-content ul li {
+    width: 50%;
+    float: left;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:
+        rgb(85, 85, 85);
+    font-size: 16px;
+
+}
+
+.about-content ul li span {
+    font-weight: bold;
+    color:
+        rgb(51, 51, 51);
+}
+
+.about-content button {
+    text-align: center;
+    width: 120px;
+    background-color: #FF305B;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 5px;
+    border-style: none;
+    color: white;
+
+}
+
+/* End of About Section */
+/* ===================================== */
+.services {
+    background-color: #F1F1F1;
+    margin-top: 200px;
+    overflow: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px 0;
+
+
+}
+
+.services .services-header {
+    text-align: center;
+    margin: 20px 0;
+    color:
+        rgb(51, 51, 51);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.services .services-header .line {
+    background-color: #FF305B;
+    width: 170px;
+    height: 1px;
+    position: relative;
+    left: 42%;
+    margin: 20px;
+}
+
+.services .services-header .line::after {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    left: 27%;
+    bottom: 4px;
+    background-color: #FF305B;
+
+}
+
+.services .services-header .line::before {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    right: 28%;
+    top: 4px;
+    background-color: #FF305B;
+}
+
+.service-content {
+    /* background-color: #FF305B; */
+    width: 25%;
+    float: left;
+    text-align: center;
+    padding: 20px;
+}
+
+.service-content .inner h3 {
+
+    color:
+        rgb(51, 51, 51);
+    font-size: 24px;
+    margin: 15px;
+
+}
+
+.service-content .inner p {
+    color:
+        rgb(85, 85, 85);
+    font-size: 16px;
+
+}
+
+.service-content .inner i {
+    color: #FF305B;
+    font-size: 36px;
+}
+
+/* End of Service Section */
+/* =============================================== */
+.portfolio {
+    /* background-color: aquamarine; */
+    text-align: center;
+    overflow: auto;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.portfolio .portfolio-header {
+    /* background-color: #FF305B; */
+    margin-top: 80px;
+
+
+}
+
+.portfolio .portfolio-header h2 {
+
+    color:
+        rgb(51, 51, 51);
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.portfolio .portfolio-header .line {
+    background-color: #FF305B;
+    width: 170px;
+    height: 1px;
+    position: relative;
+    left: 42%;
+    margin: 20px;
+}
+
+.portfolio .portfolio-header .line::after {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    left: 27%;
+    bottom: 4px;
+    background-color: #FF305B;
+
+}
+
+.portfolio .portfolio-header .line::before {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    right: 28%;
+    top: 4px;
+    background-color: #FF305B;
+}
+
+
+.portfolio .portofolio-buttons li {
+    width: 12%;
+    float: left;
+    position: relative;
+    left: 25%;
+
+}
+
+.portfolio .portofolio-buttons li button {
+    background-color: transparent;
+    border: 10px solid transparent;
+    font-size: 16px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.portfolio .portfolio-imgs {
+    /* background-color: #999999; */
+    margin: 20px;
+}
+
+.portfolio .portfolio-imgs .item {
+    width: 33.333333%;
+    float: left;
+    /* border: #020202 2px solid; */
+    padding: 15px;
+}
+
+/* End of Portfolio section */
+/* =========================================== */
+.fifth-section {
+    background-color: #F1F1F1;
+    overflow: auto;
+    margin: 60px 0;
+    padding: 70px 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.fifth-section .stats {
+    padding: 20px 30px;
+    /* background-color: #999999; */
+    width: 25%;
+    float: left;
+    /* border: #020202 solid 2px; */
+    text-align: center;
+}
+
+.fifth-section .stats i {
+    color: #FF305B;
+    font-size: 26px;
+}
+
+.fifth-section .stats h3 {
+    margin: 10px;
+    color:
+        rgb(51, 51, 51);
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+.fifth-section .stats h5 {
+    margin: 10px;
+    color:
+        rgb(85, 85, 85);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* End of Fifth section */
+/* =============================================== */
+.feedback {
+    /* background-color: #5d246e; */
+    margin: 40px 0 110px;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.feedback .feedback-head {
+    /* background-color: aqua; */
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+
+}
+
+.feedback .feedback-head h2 {
+
+    color:
+        rgb(51, 51, 51);
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.feedback .feedback-head .line {
+    background-color: #FF305B;
+    width: 170px;
+    height: 1px;
+    /* border: 6px solid black; */
+    position: relative;
+    left: 42%;
+    margin: 20px;
+}
+
+.feedback .feedback-head .line::after {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    left: 27%;
+    bottom: 4px;
+    background-color: #FF305B;
+
+}
+
+.feedback .feedback-head .line::before {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    right: 28%;
+    top: 4px;
+    background-color: #FF305B;
+}
+
+.feedback .feedback-card {
+    background-color: #F1F1F1;
+    position: relative;
+    width: 60%;
+    border-radius: 6px;
+    left: 20%;
+}
+
+.feedback .feedback-card .border {
+    width: 0;
+    height: 0;
+    border-top: #FF305B 170px solid;
+    border-right: transparent 170px solid;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    border-radius: 6px;
+}
+
+.feedback .feedback-card .card-img {
+    width: 15%;
+    float: left;
+    z-index: 2;
+    position: relative;
+    top: 30px;
+    left: 30px;
+}
+
+.feedback .feedback-card .card-img img {
+    border-radius: 100%;
+
+}
+
+.feedback .feedback-card .card-content {
+    width: 65%;
+    float: right;
+    position: relative;
+    right: 20%;
+    top: 30px;
+    right: 15%;
+}
+
+.feedback .feedback-card .card-content h3 {
+    padding: 10px;
+    color: rgb(51, 51, 51);
+    font-size: 26px;
+}
+
+.feedback .feedback-card .card-content h4 {
+    padding: 10px;
+    color: rgb(119, 119, 119);
+    font-size: 15px;
+}
+
+.feedback .feedback-card .card-content p {
+    padding: 10px;
+    color: rgb(85, 85, 85);
+    font-size: 16px;
+    font-style: italic;
+
+}
+
+.feedback .feedback-card .card-content .icon {
+    padding: 10px;
+    color: rgb(241, 195, 13);
+    font-size: 16px;
+    margin-bottom: 65px;
+
+}
+
+/* End of feedback section */
+/* ========================================= */
+.blog {
+    margin-top: 40px;
+    padding: 50px 0;
+    background-color: #F1F1F1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.blog-head {
+    /* background-color: #2f4f7f; */
+    text-align: center;
+    color:
+        rgb(51, 51, 51);
+    padding-top: 50px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.blog .blog-head .line {
+    background-color: #FF305B;
+    width: 170px;
+    height: 1.5px;
+    /* border: 6px solid black; */
+    position: relative;
+    left: 42%;
+    margin: 20px;
+}
+
+.blog .blog-head .line::after {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    left: 27%;
+    bottom: 4px;
+    background-color: #FF305B;
+
+}
+
+.blog .blog-head .line::before {
+    content: '';
+    width: 75px;
+    height: 0.5px;
+    position: absolute;
+    right: 28%;
+    top: 4px;
+    background-color: #FF305B;
+}
+
+.blog .blog-content .content-vedio {
+    aspect-ratio: 2/1;
+}
+
+.blog .blog-content {
+    background-color: #FFFFFF;
+    width: 28%;
+    float: left;
+    margin: 10px 10px;
+    padding-bottom: 20px;
+    position: relative;
+    left: 8%;
+}
+
+.blog .blog-content .inner h5 {
+    padding: 10px 20px;
+    color: rgb(85, 85, 85);
+    font-size: 16px;
+    font-weight: lighter;
+
+}
+
+.blog .blog-content .inner h3 {
+    padding: 10px 20px;
+    color: rgb(51, 51, 51);
+    font-size: 24px;
+
+
+}
+
+.blog .blog-content .inner p {
+    padding: 10px 20px;
+    color: rgb(85, 85, 85);
+
+
+}
+
+.blog .blog-content .inner a {
+    padding: 12px 20px;
+    font-size: 14px;
+    color: rgb(52, 50, 50);
+    ;
+}
+
+/* End of Blog Content */
+/* =============================================== */
+.contact {
+    margin-top: 10px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact .contact-head {
+    /* background-color: #2f4f7f; */
+    text-align: center;
+    color:
+        rgb(51, 51, 51);
+    padding-top: 50px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.contact .contact-head .line {
+    background-color: #FF305B;
+    width: 170px;
+    height: 1px;
+    /* border: 6px solid black; */
+    position: relative;
+    left: 42%;
+    margin: 20px;
+}
+
+.contact .contact-head .line::after {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    left: 27%;
+    bottom: 4px;
+    background-color: #FF305B;
+
+}
+
+.contact .contact-head .line::before {
+    content: '';
+    width: 75px;
+    height: 1px;
+    position: absolute;
+    right: 28%;
+    top: 4px;
+    background-color: #FF305B;
+}
+
+.contact form {
+    padding: 20px 40px;
+    width: 60%;
+    position: relative;
+    left: 20%;
+}
+
+form #name {
+    width: 48%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    float: left;
+}
+
+form #email {
+    width: 48%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    float: right;
+
+}
+
+form #subject {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+form button {
+    width: 20%;
+    background-color: #FF305B;
+    border-radius: 4px;
+    padding: 12px;
+    border-style: none;
+    color: white;
+}
+
+/* End of Contact Form Styles */
+/* =================================== */
+.footer {
+    background-color: #333333;
+    text-align: center;
+    padding: 60px;
+}
+
+.icons {
+    padding: 15px;
+}
+
+.footer .footer-content .icons ul li {
+    width: 3%;
+    float: left;
+    position: relative;
+    left: 43%;
+}
+
+.icons ul li a i {
+    color: white;
+    font-size: 16px;
+}
+
+.footer-content p {
+    color: white;
+    font-size: 16px;
+}
+
+span a {
+    color: #FF305B;
+}
