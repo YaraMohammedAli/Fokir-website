@@ -1,0 +1,253 @@
+/* media.css */
+
+/* =======================
+   Extra Small (Phones)
+   ======================= */
+   @media (max-width: 576px) {
+
+    .container {
+        width: 95%;
+    }
+
+    /* NAV */
+    .nav-logo, 
+    .nav-links {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+
+    .nav-links li {
+        width: 100%;
+        float: none;
+        left: 0;
+        margin: 10px 0;
+    }
+
+    /* HOME */
+    .home-content {
+        left: 5%;
+        top: 30%;
+        width: 90%;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-content h4 {
+        font-size: 18px;
+    }
+
+    /* ABOUT */
+    .about-person,
+    .about-content {
+        width: 100%;
+        float: none;
+        right: 0;
+        top: 20px;
+    }
+
+    .about-person .border {
+        display: none;
+    }
+
+    .about-person .person-img {
+        width: 100%;
+        right: 0;
+        top: 0;
+    }
+
+    .about-content .buttons {
+        width: 50%;
+    }
+
+    /* SERVICES */
+    .service-content {
+        width: 100%;
+        float: none;
+    }
+
+    /* PORTFOLIO */
+    .portfolio .portofolio-buttons li {
+        width: 100%;
+        float: none;
+        left: 0;
+        margin: 5px 0;
+        text-align: center;
+    }
+
+    .portfolio .portfolio-imgs .item {
+        width: 100%;
+        float: none;
+    }
+
+    /* STATS */
+    .fifth-section .stats {
+        width: 100%;
+        float: none;
+        margin-bottom: 20px;
+    }
+
+    /* FEEDBACK */
+    .feedback .feedback-card {
+        width: 95%;
+        left: 2.5%;
+    }
+
+    .feedback .feedback-card .card-img,
+    .feedback .feedback-card .card-content {
+        width: 100%;
+        float: none;
+        left: 0;
+        right: 0;
+        text-align: center;
+    }
+
+    /* BLOG */
+    .blog .blog-content {
+        width: 100%;
+        float: none;
+        left: 0;
+        margin: 15px 0;
+    }
+    .blog .blog-content iframe{
+        width:457px ;
+        height: 250px ;
+    }
+
+
+    /* CONTACT */
+    .contact form {
+        width: 95%;
+        left: 2.5%;
+    }
+
+    form #name,
+    form #email {
+        width: 100%;
+        float: none;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .footer .footer-content .icons ul li {
+        width: auto;
+        float: none;
+        display: inline-block;
+        left: 0;
+        margin: 5px;
+    }
+}
+
+/* =======================
+   Tablets
+   ======================= */
+@media (min-width: 577px) and (max-width: 992px) {
+
+    .container {
+        width: 90%;
+    }
+
+    /* NAV */
+    .nav-logo {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+
+    .nav-links {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+
+    .nav-links li {
+        width: auto;
+        float: none;
+        display: inline-block;
+        left: 0;
+        margin: 0 10px;
+    }
+
+    /* ABOUT */
+    .about-person,
+    .about-content {
+        width: 100%;
+        float: none;
+        top: 20px;
+        right: 0;
+        text-align: center;
+    }
+
+    .about-person .border {
+        display: none;
+    }
+
+    .about-person .person-img {
+        width: 60%;
+        margin: 0 auto;
+        float: none;
+        top: 0;
+        right: 0;
+    }
+
+    .about-content .buttons {
+        width: 40%;
+        float: none;
+        margin: 0 auto;
+    }
+
+    /* SERVICES */
+    .service-content {
+        width: 50%;
+        float: left;
+    }
+
+    /* PORTFOLIO */
+    .portfolio .portfolio-imgs .item {
+        width: 50%;
+        float: left;
+    }
+
+    /* STATS */
+    .fifth-section .stats {
+        width: 50%;
+        float: left;
+    }
+
+    /* BLOG */
+    .blog .blog-content {
+        width: 45%;
+        float: left;
+        margin: 2.5%;
+        left: 0;
+    }
+
+    /* CONTACT */
+    .contact form {
+        width: 80%;
+        left: 10%;
+    }
+
+    form #name,
+    form #email {
+        width: 48%;
+    }
+
+    form button {
+        width: 40%;
+    }
+
+    /* FOOTER */
+    .footer .footer-content .icons ul li {
+        width: auto;
+        float: none;
+        display: inline-block;
+        left: 0;
+        margin: 0 10px;
+    }
+}

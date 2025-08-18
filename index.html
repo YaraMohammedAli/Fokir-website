@@ -8,13 +8,19 @@
     <link rel="stylesheet" href="./css/index.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <link rel="stylesheet" href="./css/icofont.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/media.css">    
 </head>
 
 <body>
-    
-    <div class="nav">
+
+    <div class="nav xs-100 ">
         <div class="container">
-            <div class="nav-logo">
+            <div class="nav-logo ">
                 <a href="index.html">Fokir</a>
             </div>
             <div class="nav-links">
@@ -46,14 +52,14 @@
 
     <div id="about" class="about">
         <div class="container">
-            <div class="about-person">
+            <div class="about-person sm-40">
                 <div class="border"></div>
-                <div class="person-img">
+                <div class="person-img ">
                     <img src="./images/person1.jpg" alt="first-person">
                 </div>
                 <div class="clr"></div>
             </div>
-            <div class="about-content">
+            <div class="about-content sm-60 ">
                 <h2>Hello,</h2>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temporbr<br> incididunt ut
                     labore
@@ -72,9 +78,15 @@
                     <li><span>E-mail:</span> example@gmail.com</li>
                     <div class="clr"></div>
                 </ul>
-                <button>Download CV <i class="fa-duotone fa-solid fa-download"
-                        style="--fa-primary-color: #ffffff; --fa-secondary-color: #ffffff;"></i> </button>
-                <button>Hire Me <i class="fa-solid fa-paper-plane" style="color: #ffffff;"></i></button>
+                <div class="buttons">
+                    <a href="#">Download CV<i class="fa-duotone fa-solid fa-download"
+                            style="--fa-primary-color: #ffffff; --fa-secondary-color: #ffffff;"></i></a>
+                </div>
+                <div class="buttons hire">
+                    <a href="#">Hire Me <i class="fa-solid fa-paper-plane" style="color: #ffffff;"></i></a>
+                </div>
+                <div class="clr"></div>
+
             </div>
             <div class="clr"></div>
 
@@ -137,31 +149,37 @@
             </div>
             <div class="portofolio-buttons">
                 <ul>
-                    <li><button>ALL</button></li>
-                    <li><button>GRAPHIC</button></li>
-                    <li><button>WEB DESIGN</button></li>
-                    <li><button>BRANDING</button></li>
+                    <li><a href="#">ALL</a></li>
+                    <li><a href="#">GRAPHIC</a></li>
+                    <li><a href="#">WEB DESIGN</a></li>
+                    <li><a href="#">BRANDING</a></li>
                     <div class="clr"></div>
                 </ul>
             </div>
             <div class="portfolio-imgs">
                 <div class="item">
-                    <img src="./images/item1.jpg" alt="item-1">
+                    <a href="#"> <img src="./images/item1.jpg" alt="item-1">
+                    </a>
                 </div>
                 <div class="item">
-                    <img src="./images/item2.jpg" alt="item-2">
+                    <a href="#"> <img src="./images/item2.jpg" alt="item-2">
+                    </a>
                 </div>
                 <div class="item">
-                    <img src="./images/item3.jpg" alt="item-3">
+                    <a href="#"> <img src="./images/item3.jpg" alt="item-3">
+                    </a>
                 </div>
                 <div class="item">
-                    <img src="./images/item4.jpg" alt="item-4">
+                    <a href="#"> <img src="./images/item4.jpg" alt="item-4">
+                    </a>
                 </div>
                 <div class="item">
-                    <img src="./images/item5.jpg" alt="item-5">
+                    <a href="#"> <img src="./images/item5.jpg" alt="item-5">
+                    </a>
                 </div>
                 <div class="item">
-                    <img src="./images/item6.jpg" alt="item-6">
+                    <a href="#"> <img src="./images/item6.jpg" alt="item-6">
+                    </a>
                 </div>
                 <div class="clr"></div>
             </div>
@@ -295,14 +313,15 @@
                 <input type="email" name="email" id="email" placeholder="Email" required autocomplete="off">
                 <div class="clr"></div>
                 <input type="text" name="subject" id="subject" placeholder="Subject" required autocomplete="off">
-                <textarea rows="5" cols="30" name="message" id="message" placeholder="Message for me" required autocomplete="off"></textarea>
+                <textarea rows="5" cols="30" name="message" id="message" placeholder="Message for me" required
+                    autocomplete="off"></textarea>
                 <button>SEND MESSAGE</button>
             </form>
         </div>
     </div>
     <!-- End of Contact Section -->
 
-    <div id="footer" class="footer">
+    <div class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="icons">
